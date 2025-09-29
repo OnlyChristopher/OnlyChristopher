@@ -24,13 +24,6 @@
 - [skills-secure-repository-supply-chain](https://github.com/OnlyChristopher/skills-secure-repository-supply-chain)
 - [skills-getting-started-with-github-copilot](https://github.com/OnlyChristopher/skills-getting-started-with-github-copilot)
 
-## 📫 Cómo contactarme
-
-- Email: *(agrega tu correo aquí si lo deseas)*
-- LinkedIn: *(agrega tu perfil si lo deseas)*
-- Twitter/X: *(agrega tu usuario si lo deseas)*
-
----
 
 > "La mejor manera de predecir el futuro es crearlo." – Peter Drucker
 
